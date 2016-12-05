@@ -1,0 +1,1 @@
+before you get started, it's important to take account of a few things:
