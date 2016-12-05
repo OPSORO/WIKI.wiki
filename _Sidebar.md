@@ -1,6 +1,6 @@
 # Prepare
-* [[General tips|Material---General-tips]]  
-* [[General tips|Prepare---General-tips]]  
+* [[Material |Prepare---Material]]  
+* [[Prepare |Prepare---Prepare]]  
   
 ## Modules
 * [[Right eyebrow|Modules---Right-eyebrow]]  
