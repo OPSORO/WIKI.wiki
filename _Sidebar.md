@@ -1,5 +1,6 @@
-# Hardware
-* [[General tips|Hardware---General-tips]]  
+# Prepare
+* [[General tips|Material---General-tips]]  
+* [[General tips|Prepare---General-tips]]  
   
 ## Modules
 * [[Right eyebrow|Modules---Right-eyebrow]]  
