@@ -1,6 +1,6 @@
 
 ### General
-[[Info|Info---General]]  
+* [[Info|Info---General]]  
 
 ## Modules
 * [[Heart|Modules---Heart]]  
