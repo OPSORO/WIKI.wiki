@@ -2,12 +2,10 @@
 * [[Material |Prepare---Material]]  
 * [[Prepare |Prepare---Prepare]]  
   
-## Modules
-* [[Right eyebrow|Modules---Right-eyebrow]]  
-* [[Left eyebrow|Modules---Left-eyebrow]]  
-* [[Mouth|Modules---Mouth]]  
-* [[Right eye|Modules---Right-eye]]  
-* [[Left eye|Modules---Left-eye]]  
+## Design Boards
+* [[Assemble|Design-Boards---Assemble]]  
+* [[Use|Design-Boards---Use]]  
+
 
 ## Assembling Ono
 * [[Assembling the frame|Ono---Assembling-the-frame]]  
