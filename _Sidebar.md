@@ -1,11 +1,5 @@
-# Prepare
-* [[Material |Prepare---Material]]  
+# Prepare 
 * [[Prepare |Prepare---Prepare]]  
-  
-## Design Boards
-* [[Assemble|Design-Boards---Assemble]]  
-* [[Use|Design-Boards---Use]]  
-
 
 ## Modules
 * [[Heart|Modules---Heart]]  
